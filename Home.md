@@ -87,33 +87,33 @@ The AIV SCSI board has 3 additional connections, 2 for power and 1 for the video
 
 The required materials are shown in the following table:
 
-| Ref                        | Qnty | Value                  | Footprint                                                         | Description                                                                                                 |
-|----------------------------|------|------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
-| A6, A5, A4, A3, A2, A1, A7 | 7    | 33nF                   | Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm                       | Unpolarized capacitor                                                                                       |
-| C2, C1                     | 2    | 22uF                   | Capacitors_THT:CP_Radial_Tantal_D5.0mm_P5.00mm                    | Polarised capacitor                                                                                         |
-| C3                         | 1    | 100pF                  | Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm                       | Unpolarized capacitor                                                                                       |
-| C4                         | 1    | 10uF                   | Capacitors_THT:CP_Radial_Tantal_D5.0mm_P5.00mm                    | Polarised capacitor                                                                                         |
-| D2, D1                     | 2    | 1N4148                 | Diodes_THT:D_DO-35_SOD27_P10.16mm_Horizontal                      | 100V 0.15A standard switching diode, DO-35                                                                  |
-| IC1                        | 1    | 74AS373                | Housings_DIP:DIP-20_W7.62mm                                       | 8 bits Latch, 3 state Out                                                                                   |
-| IC2                        | 1    | 74LS240                | Housings_DIP:DIP-20_W7.62mm                                       | 8 bits BUS Buffer (Inverter) 3 State out                                                                    |
-| IC3                        | 1    | 74LS373                | Housings_DIP:DIP-20_W7.62mm                                       | 8 bits Latch, 3 state Out                                                                                   |
-| IC4                        | 1    | 74HC138                | Housings_DIP:DIP-16_W7.62mm                                       | Decoder 3 to 8 (active low outputs)                                                                         |
-| IC5                        | 1    | 74LS07                 | Housings_DIP:DIP-14_W7.62mm                                       | Hex Buffer (inverting) with open-collector outputs                                                          |
-| IC6                        | 1    | 74LS14                 | Housings_DIP:DIP-14_W7.62mm                                       | Hex Inverter                                                                                               |
-| IC7                        | 1    | 74HC74                 | Housings_DIP:DIP-14_W7.62mm                                       | Dual D FlipFlop, Set &amp; Reset                                                                            |
-| IC8                        | 1    | 74LS279                | Housings_DIP:DIP-16_W7.62mm                                       |
-| J1                         | 1    | +5VA Spade             | Additional_footprints:PCB_Blade_Terminal_6.3mm                    | Generic connector, single row, 01x01                                                                        |
-| J2                         | 1    | 0VA Spade              | Additional_footprints:PCB_Blade_Terminal_6.3mm                    | Generic connector, single row, 01x01                                                                        |
-| J3                         | 1    | Wire/Red               | Connectors:Pin_d1.4mm_L8.5mm_W2.8mm_FlatFork                      | Generic connector, single row, 01x01                                                                        |
-| J4                         | 1    | Wire/Yellow            | Connectors:Pin_d1.4mm_L8.5mm_W2.8mm_FlatFork                      | Generic connector, single row, 01x01                                                                        |
-| J5                         | 1    | Wire/Black             | Connectors:Pin_d1.4mm_L8.5mm_W2.8mm_FlatFork                      | Generic connector, single row, 01x01                                                                        |
-| OSC1                       | 1    | VTCXO-14               | Oscillators:Oscillator_DIP-14                                     | Voltage-Controlled Crystal Clock Oscillator, DIP14-style metal package                                      |
-| PL1                        | 1    | 50 Way IDC Plug        | Connectors_Multicomp:Multicomp_MC9A12-5034_2x25x2.54mm_Straight   | Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers) |
-| PL2                        | 1    | 20 Way SIL             | Pin_Headers:Pin_Header_Straight_1x20_Pitch2.54mm (Note: optional) | Generic connector, single row, 01x20                                                                        |
-| R1, R2, R3                 | 3    | 2K2                    | Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal   | Resistor                                                                                                    |
-| R4                         | 1    | 2R2                    | Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal   | Resistor                                                                                                    |
-| R5                         | 1    | 100R                   | Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal   | Resistor                                                                                                    |
-| RP1                        | 1    | Bourns-4116R-3-221/331 | Housings_DIP:DIP-16_W7.62mm                                       | Resistor array                                                                                              |
+| Ref | Qnty | Value | Footprint | Description |
+|---|---|---|---|---|
+| A6, A5, A4, A3, A2, A1, A7 | 7 | 33nF | Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm | Unpolarized capacitor |
+| C2, C1 | 2 | 22uF | Capacitors_THT:CP_Radial_Tantal_D5.0mm_P5.00mm | Polarised capacitor |
+| C3 | 1 | 100pF | Capacitors_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm | Unpolarized capacitor |
+| C4 | 1 | 10uF | Capacitors_THT:CP_Radial_Tantal_D5.0mm_P5.00mm | Polarised capacitor |
+| D2, D1 | 2 | 1N4148 | Diodes_THT:D_DO-35_SOD27_P10.16mm_Horizontal | 100V 0.15A standard switching diode, DO-35 |
+| IC1 | 1 | 74AS373 | Housings_DIP:DIP-20_W7.62mm | 8 bits Latch, 3 state Out |
+| IC2 | 1 | 74LS240 | Housings_DIP:DIP-20_W7.62mm | 8 bits BUS Buffer (Inverter) 3 State out |
+| IC3 | 1 | 74LS373 | Housings_DIP:DIP-20_W7.62mm | 8 bits Latch, 3 state Out |
+| IC4 | 1 | 74HC138 | Housings_DIP:DIP-16_W7.62mm | Decoder 3 to 8 (active low outputs) |
+| IC5 | 1 | 74LS07 | Housings_DIP:DIP-14_W7.62mm | Hex Buffer (inverting) with open-collector outputs |
+| IC6 | 1 | 74LS14 | Housings_DIP:DIP-14_W7.62mm | Hex Inverseur |
+| IC7 | 1 | 74HC74 | Housings_DIP:DIP-14_W7.62mm | Dual D FlipFlop, Set &amp; Reset |
+| IC8 | 1 | 74LS279 | Housings_DIP:DIP-16_W7.62mm |
+| J1 | 1 | +5VA Spade | Additional_footprints:PCB_Blade_Terminal_6.3mm | Generic connector, single row, 01x01 |
+| J2 | 1 | 0VA Spade | Additional_footprints:PCB_Blade_Terminal_6.3mm | Generic connector, single row, 01x01 |
+| J3 | 1 | Wire/Red | Connectors:Pin_d1.4mm_L8.5mm_W2.8mm_FlatFork | Generic connector, single row, 01x01 |
+| J4 | 1 | Wire/Yellow | Connectors:Pin_d1.4mm_L8.5mm_W2.8mm_FlatFork | Generic connector, single row, 01x01 |
+| J5 | 1 | Wire/Black | Connectors:Pin_d1.4mm_L8.5mm_W2.8mm_FlatFork | Generic connector, single row, 01x01 |
+| OSC1 | 1 | VTCXO-14 | Oscillators:Oscillator_DIP-14 | Voltage-Controlled Crystal Clock Oscillator, DIP14-style metal package |
+| PL1 | 1 | 50 Way IDC Plug | Connectors_Multicomp:Multicomp_MC9A12-5034_2x25x2.54mm_Straight | Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers) |
+| PL2 | 1 | 20 Way SIL | Pin_Headers:Pin_Header_Straight_1x20_Pitch2.54mm (Note: optional) | Generic connector, single row, 01x20 |
+| R1, R2, R3 | 3 | 2K2 | Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal | Resistor |
+| R4 | 1 | 2R2 | Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal | Resistor |
+| R5 | 1 | 100R | Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal | Resistor |
+| RP1 | 1 | Bourns-4116R-3-221/331 | Housings_DIP:DIP-16_W7.62mm | Resistor array |
 
 ## Files for download
 
